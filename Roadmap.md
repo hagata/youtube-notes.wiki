@@ -3,9 +3,8 @@ While the Beta is nearly feature-complete, there are a few core features we'd li
 
 ## First release additional features
 - Offline Note reading/taking; overall better offline handling
-- 
+- Sidebar organization, categories
 
---
 ## Future Development Roadmap
 After the first release, we plan to expand to different browsers first, then add a few key features
 - Firefox plugin
@@ -17,3 +16,5 @@ After the first release, we plan to expand to different browsers first, then add
 
 ## Maybes
 Some ideas that are under consideration for the first release and future development
+- Thumbnail view with video thumbnails
+- capture frame for adding video screenshots in notes
