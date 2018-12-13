@@ -4,6 +4,7 @@ While the Beta is nearly feature-complete, there are a few core features we'd li
 ## First release additional features
 - Offline Note reading/taking; overall better offline handling
 - Sidebar organization, categories
+- Dark mode
 
 ## Future Development Roadmap
 After the first release, we plan to expand to different browsers first, then add a few key features
