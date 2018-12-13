@@ -13,6 +13,7 @@ After the first release, we plan to expand to different browsers first, then add
 - Markdown Support
 - Add clickable marker elements to YouTube Video player timeline (TBD)
 - Export to third-party apps, e.g., Evernote, Dropbox
+- Search Notes
 
 ## Maybes
 Some ideas that are under consideration for the first release and future development
